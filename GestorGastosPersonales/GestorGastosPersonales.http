@@ -1,0 +1,6 @@
+@GestorGastosPersonales_HostAddress = http://localhost:5029
+
+GET {{GestorGastosPersonales_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
