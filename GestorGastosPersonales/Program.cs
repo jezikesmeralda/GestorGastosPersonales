@@ -1,5 +1,7 @@
 using GestorGastosPersonales.Data;
 using Microsoft.EntityFrameworkCore;
+using GestorGastosPersonales.Repositories;
+using GestorGastosPersonales.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -17,6 +19,14 @@ builder.Services.AddDbContext<GestorGastosDbContext>(options =>
 builder.Services.AddOpenApi();
 
 var app = builder.Build();
+
+builder.Services.AddScoped(typeof(IRepository<>), typeof(Repository<>));
+builder.Services.AddScoped<IMovimientoRepository, MovimientoRepository>();
+
+
+builder.Services.AddScoped<ICuentaService, CuentaService>();
+builder.Services.AddScoped<ICategoriaService, CategoriaService>();
+builder.Services.AddScoped<IMovimientoService, MovimientoService>();
 
 // Configurar pipeline
 if (app.Environment.IsDevelopment())
