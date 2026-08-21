@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GestorGastosPersonales")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+32e5c3c8d84d4804e222c4ef831b2b666578efc1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0f9ee35a14bd258ddb1226bc2169a1310db141d2")]
 [assembly: System.Reflection.AssemblyProductAttribute("GestorGastosPersonales")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GestorGastosPersonales")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
